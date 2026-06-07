@@ -1,0 +1,46 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# Credentials & secrets
+.env
+.env.*
+*.secret
+secrets.*
+
+# Spring Boot - application properties with credentials
+**/src/main/resources/application.properties
+**/src/main/resources/application.yml
+**/src/main/resources/application.yaml
+# Allow example/template files
+!**/application.properties.example
+!**/application.yml.example
+
+# Java keystore / cert files
+*.jks
+*.p12
+*.pem
+*.key
+*.cer
+
+# Build output
+target/
+build/
+out/
+
+# Node
+node_modules/
+dist/
+.npm
+
+# Logs
+*.log
+logs/
